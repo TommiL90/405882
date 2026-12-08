@@ -1,7 +1,7 @@
 {
   "name": "bm-electricidade",
   "version": "1.0.1",
-  "description": "BM Electricidade - Eletricista em Ubatuba | Soluções Elétricas Profissionais",
+  "description": "BM Eletricidade - Eletricista em Ubatuba | Soluções Elétricas Profissionais",
   "main": "html/index.html",
   "scripts": {
     "dev": "vercel dev",
@@ -15,7 +15,7 @@
     "emergência elétrica",
     "manutenção elétrica"
   ],
-  "author": "BM Electricidade",
+  "author": "BM Eletricidade",
   "license": "MIT",
   "devDependencies": {
     "vercel": "^32.0.0"

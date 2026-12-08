@@ -4,7 +4,7 @@ Este archivo proporciona orientación a Claude Code (claude.ai/code) al trabajar
 
 ## Resumen del Proyecto
 
-BM Electricidade es una landing page de alta conversión para una empresa de servicios eléctricos en Ubatuba, São Paulo, Brasil. El sitio está desplegado en Vercel y sirve como plataforma de marketing de una sola página optimizada para la generación de leads locales a través de llamadas telefónicas y mensajería por WhatsApp.
+BM Eletricidade es una landing page de alta conversión para una empresa de servicios eléctricos en Ubatuba, São Paulo, Brasil. El sitio está desplegado en Vercel y sirve como plataforma de marketing de una sola página optimizada para la generación de leads locales a través de llamadas telefónicas y mensajería por WhatsApp.
 
 **Objetivo Principal del Negocio**: Convertir visitantes locales en solicitudes de servicio a través de múltiples puntos de contacto (WhatsApp, teléfono, formularios).
 
