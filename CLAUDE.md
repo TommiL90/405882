@@ -90,15 +90,13 @@ Ubicados en la sección `<head>` de `html/index.html:52-196`:
    - `serviceArea`: Radio de 50km desde el punto central
    - `openingHours`: Lunes-Viernes 8am-6pm, Sábado 8am-12pm
 
-2. **Schemas de Service** (líneas 157-183)
-   - Schemas separados para "Instalação Elétrica Residencial" y "Emergência Elétrica 24h"
-   - Asocia servicios con la entidad LocalBusiness
-
-3. **Schema SocialMediaProfile** (líneas 185-196)
-   - Enlaza perfil de Instagram para señales sociales
+2. **Un único `@graph` JSON-LD** (actualizado 2026-12-08)
+   - `Electrician` (`#business`) con `hasOfferCatalog` de los 8 servicios de la página
+   - `WebSite` y `FAQPage`; las preguntas del FAQPage deben coincidir con la sección visible `#s-faq`
+   - Si cambias horarios, servicios o FAQ, actualiza también `html/llms.txt`
 
 ### Mejores Prácticas de SEO Implementadas
-- **URL Canónica**: `https://www.bmelectricidade.com.br/`
+- **URL Canónica**: `https://www.bmeletricidade.com.br/` (sin la "c": `bmelectricidade.com.br` no existe)
 - **Palabras clave**: "eletricista em Ubatuba", "eletricista 24h", "instalação elétrica" usadas extensivamente
 - **Etiquetas alt**: Todas las imágenes tienen texto alt descriptivo
 - **Open Graph + Twitter Cards**: Para compartir en redes sociales

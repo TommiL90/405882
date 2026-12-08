@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bmelectricidade.com.br/sitemap.xml
+Sitemap: https://www.bmeletricidade.com.br/sitemap.xml

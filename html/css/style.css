@@ -2018,3 +2018,62 @@ textarea::placeholder {
 	background-color: #a81f36;
 	color: #fff;
 }
+
+/* FAQ */
+.s-faq {
+	padding: 80px 0;
+	background: #F6F6F6;
+}
+
+.faq-list {
+	max-width: 860px;
+	margin: 40px auto 0;
+	display: grid;
+	gap: 12px;
+}
+
+.faq-item {
+	background: #fff;
+	border-radius: 0.75rem;
+	border-left: 4px solid #C9E465;
+	padding: 18px 22px;
+}
+
+.faq-item summary {
+	cursor: pointer;
+	font-weight: 700;
+	color: #1D2A3B;
+	list-style: none;
+	position: relative;
+	padding-right: 28px;
+}
+
+.faq-item summary::-webkit-details-marker {
+	display: none;
+}
+
+.faq-item summary::after {
+	content: "+";
+	position: absolute;
+	right: 0;
+	top: 50%;
+	transform: translateY(-50%);
+	font-size: 1.4rem;
+	color: #C32A45;
+}
+
+.faq-item[open] summary::after {
+	content: "−";
+}
+
+.faq-item p {
+	margin: 12px 0 0;
+	color: #6D6A6A;
+	line-height: 1.6;
+}
+
+@media (max-width: 575px) {
+	.s-faq {
+		padding: 56px 0;
+	}
+}

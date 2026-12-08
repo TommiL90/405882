@@ -11,6 +11,10 @@
       "destination": "/html/sitemap.xml"
     },
     {
+      "source": "/llms.txt",
+      "destination": "/html/llms.txt"
+    },
+    {
       "source": "/",
       "destination": "/html/index.html"
     },
